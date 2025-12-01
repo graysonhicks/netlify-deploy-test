@@ -1,0 +1,31 @@
+{
+  "name": "netlify-test",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "mastra": "0.0.0-netlify-no-bundle-20251127120354"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "start": "mastra start"
+  },
+  "dependencies": {
+    "@mastra/core": "0.0.0-netlify-no-bundle-20251127120354",
+    "@mastra/deployer-netlify": "0.0.0-netlify-no-bundle-20251127120354",
+    "@mastra/evals": "0.0.0-netlify-no-bundle-20251127120354",
+    "@mastra/libsql": "0.0.0-netlify-no-bundle-20251127120354",
+    "@mastra/loggers": "0.0.0-netlify-no-bundle-20251127120354",
+    "@mastra/memory": "0.0.0-netlify-no-bundle-20251127120354",
+    "@types/node": "24.10.1",
+    "zod": "4"
+  }
+}
