@@ -46,10 +46,10 @@ export const weatherAgent = new Agent({
       },
     },
   },
-  // memory: new Memory({
-  //   storage: new LibSQLStore({
-  //     id: 'weather-agent',
-  //     url: 'file:../mastra.db', // path is relative to the .mastra/output directory
-  //   }),
-  // }),
+  memory: new Memory({
+    storage: new LibSQLStore({
+      id: 'weather-agent',
+      url: 'file:../mastra.db', // path is relative to the .mastra/output directory
+    }),
+  }),
 });
